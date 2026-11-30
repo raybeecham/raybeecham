@@ -24,11 +24,11 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 <!-- FRONTIER-SIGNAL:START -->
 **Rising this week:** ↗ AI Security · ↗ Quantum Sensing
 
-- → **QEC / Fault Tolerance** · [A scalable dense silicon qubit architecture with logical operations](https://arxiv.org/abs/2611.33590) <sub>arXiv RSS quant-ph, Nov 25</sub>
+- ↘ **QEC / Fault Tolerance** · [A scalable dense silicon qubit architecture with logical operations](https://arxiv.org/abs/2611.33590) <sub>arXiv RSS quant-ph, Nov 25</sub>
 - → **PQC / Crypto Agility** · [Banks lead UK firms in adopting post-quantum key exchange](https://quantumzeitgeist.com/cdn-providers-post-quantum-key-exchange) <sub>Quantum Zeitgeist, Nov 27</sub>
-- → **Quantum Networking** · [IDEMIA Secure Transactions and IonQ Validate QKD Interoperability with IDEMIA Sphere Cybersecurity Platform](https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform) <sub>Quantum Computing Report, Nov 24</sub>
+- ↘ **Quantum Networking** · [IDEMIA Secure Transactions and IonQ Validate QKD Interoperability with IDEMIA Sphere Cybersecurity Platform](https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform) <sub>Quantum Computing Report, Nov 24</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-11-29 05:02 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-11-30 05:39 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

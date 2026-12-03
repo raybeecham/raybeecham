@@ -22,13 +22,13 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 ## <img src="assets/signal-mark.svg" width="28" height="28" alt=""> Live from the research desk
 
 <!-- FRONTIER-SIGNAL:START -->
-**Rising this week:** ↗ PQC / Crypto Agility · ↗ Standards / Government · ↗ Quantum Sensing
+**Rising this week:** ↗ Quantum Software / Tooling · ↗ Standards / Government · ↗ Quantum Sensing
 
-- ↗ **PQC / Crypto Agility** · [Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs](https://arxiv.org/abs/2611.39511) <sub>arXiv RSS cs.CR, Nov 30</sub>
+- → **PQC / Crypto Agility** · [Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs](https://arxiv.org/abs/2611.39511) <sub>arXiv RSS cs.CR, Nov 30</sub>
 - → **QEC / Fault Tolerance** · [A scalable dense silicon qubit architecture with logical operations](https://arxiv.org/abs/2611.33590) <sub>arXiv RSS quant-ph, Nov 25</sub>
-- ↘ **Quantum Networking** · [IDEMIA Secure Transactions and IonQ Validate QKD Interoperability with IDEMIA Sphere Cybersecurity Platform](https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform) <sub>Quantum Computing Report, Nov 24</sub>
+- ↘ **Quantum Networking** · [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) <sub>The Quantum Insider, Dec 1</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-01 13:42 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-02 19:44 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

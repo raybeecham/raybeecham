@@ -22,13 +22,13 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 ## <img src="assets/signal-mark.svg" width="28" height="28" alt=""> Live from the research desk
 
 <!-- FRONTIER-SIGNAL:START -->
-**Rising this week:** ↗ PQC / Crypto Agility · ↗ Quantum Software / Tooling · ↗ Patent Intelligence · ↗ Standards / Government · ↗ Quantum Sensing
+**Rising this week:** ↗ PQC / Crypto Agility · ↗ Patent Intelligence · ↗ Quantum Software / Tooling · ↗ Standards / Government · ↗ Quantum Sensing
 
 - ↗ **Quantum Software / Tooling** · [PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries](https://arxiv.org/abs/2612.03088) <sub>arXiv RSS cs.CR, Dec 2</sub>
 - ↗ **PQC / Crypto Agility** · [Cisco says don’t pause your quantum-safe upgrade yet](https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your) <sub>Quantum Zeitgeist, Dec 3</sub>
 - → **Quantum Networking** · [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) <sub>The Quantum Insider, Dec 1</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-06 05:18 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-07 05:45 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

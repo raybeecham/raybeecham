@@ -28,7 +28,7 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 - ↗ **PQC / Crypto Agility** · [Cisco says don’t pause your quantum-safe upgrade yet](https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your) <sub>Quantum Zeitgeist, Dec 3</sub>
 - → **Quantum Networking** · [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) <sub>The Quantum Insider, Dec 1</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-07 05:45 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-08 09:26 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

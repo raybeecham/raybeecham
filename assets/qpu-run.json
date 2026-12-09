@@ -51,5 +51,9 @@
       "1111": 0.205267
     }
   },
-  "pending": null
+  "pending": {
+    "job_id": "dccso4vtgevs73f1g300",
+    "backend": "ibm_kingston",
+    "submitted_at": "2026-12-09T21:45:55+00:00"
+  }
 }

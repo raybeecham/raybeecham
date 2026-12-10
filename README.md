@@ -3,12 +3,12 @@
   <img src="assets/profile-banner.svg" alt="Ray Beecham. Security, quantum, and applied AI. Evidence before claims. Mission before technology." width="100%">
 </picture>
 <!-- QPU-RUN:START -->
-<sub>The circuit in the banner ran on IBM Quantum <b>ibm_fez</b> on Dec 2, 2026; its output bits replay 8 of 1,024 measured shots (most common outcome <code>0000</code>, 46%). <a href="assets/qpu-run.json">Run data</a></sub>
+<sub>The circuit in the banner ran on IBM Quantum <b>ibm_kingston</b> on Dec 9, 2026; its output bits replay 8 of 1,024 measured shots (most common outcome <code>0000</code>, 44%). <a href="assets/qpu-run.json">Run data</a></sub>
 <details><summary><sub>How is this different from a simulation?</sub></summary>
 
 <img src="assets/qpu-chart.svg" alt="Bar chart comparing noiseless probabilities with the measured shots" width="100%">
 
-<sub>Job <code>dc7p5l5pv6mc73bss66g</code>. Noiseless values come from a statevector simulation of the same circuit.</sub>
+<sub>Job <code>dccso4vtgevs73f1g300</code>. Noiseless values come from a statevector simulation of the same circuit.</sub>
 </details>
 <!-- QPU-RUN:END -->
 

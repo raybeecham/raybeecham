@@ -22,13 +22,13 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 ## <img src="assets/signal-mark.svg" width="28" height="28" alt=""> Live from the research desk
 
 <!-- FRONTIER-SIGNAL:START -->
-**Rising this week:** ↗ PQC / Crypto Agility · ↗ Patent Intelligence · ↗ Quantum Software / Tooling · ↗ Standards / Government · ↗ Quantum Sensing
+**Rising this week:** ↗ Quantum Hardware · ↗ Patent Intelligence · ↗ Quantum Software / Tooling · ↗ Standards / Government · ↗ Quantum Sensing
 
-- ↗ **Quantum Software / Tooling** · [PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries](https://arxiv.org/abs/2612.03088) <sub>arXiv RSS cs.CR, Dec 2</sub>
-- ↗ **PQC / Crypto Agility** · [Cisco says don’t pause your quantum-safe upgrade yet](https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your) <sub>Quantum Zeitgeist, Dec 3</sub>
-- → **Quantum Networking** · [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) <sub>The Quantum Insider, Dec 1</sub>
+- ↘ **PQC / Crypto Agility** · [AI attacks hint at quantum risk for lattice cryptography migration](https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice) <sub>Quantum Zeitgeist, Dec 11</sub>
+- → **QEC / Fault Tolerance** · [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) <sub>The Quantum Insider, Dec 11</sub>
+- ↗ **Quantum Hardware** · [IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC](https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc) <sub>Quantum Computing Report, Dec 6</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-08 09:26 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-12 13:27 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

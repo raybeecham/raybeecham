@@ -1,5 +1,5 @@
 {
-  "scanned_on": "Dec 6, 2026",
+  "scanned_on": "Dec 13, 2026",
   "repos": [
     "Chrono",
     "claude-certified-associate-foundations",
@@ -356,7 +356,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/conferences.py",
-      "line": 143,
+      "line": 237,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -375,7 +375,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/conferences.py",
-      "line": 194,
+      "line": 299,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -394,7 +394,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/conferences.py",
-      "line": 208,
+      "line": 313,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -413,7 +413,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/conferences.py",
-      "line": 335,
+      "line": 440,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -432,7 +432,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/conferences.py",
-      "line": 345,
+      "line": 450,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -527,7 +527,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/news_intelligence.py",
-      "line": 1486,
+      "line": 1533,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -603,7 +603,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/publication.py",
-      "line": 26,
+      "line": 73,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -622,7 +622,7 @@
     },
     {
       "file": "pqc_quantum_research_agent/publication.py",
-      "line": 47,
+      "line": 101,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -812,7 +812,7 @@
     },
     {
       "file": "scripts/build_dashboard.py",
-      "line": 358,
+      "line": 396,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,
@@ -870,6 +870,25 @@
     {
       "file": "scripts/sync_feed_issues.py",
       "line": 20,
+      "api": "hashlib.sha256",
+      "algorithm": "SHA-256",
+      "mode": null,
+      "key_size": null,
+      "protocol": null,
+      "risk_level": "LOW",
+      "risk_reason": "Modern hash",
+      "pqc_status": "SAFE",
+      "harvest_now_decrypt_later_risk": false,
+      "source_type": "code",
+      "language": "python",
+      "runtime_observed": false,
+      "confidence": "HIGH",
+      "evidence": "hashlib.sha256",
+      "repo": "quantum-research-scout"
+    },
+    {
+      "file": "tests/test_publication.py",
+      "line": 95,
       "api": "hashlib.sha256",
       "algorithm": "SHA-256",
       "mode": null,

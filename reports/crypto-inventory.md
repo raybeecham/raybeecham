@@ -1,10 +1,10 @@
 # Crypto self-scan
 
-Weekly cryptographic inventory of my own public repositories, produced with [crypto-inventory-demo](https://github.com/raybeecham/crypto-inventory-demo) (CodeQL for Python plus a TLS configuration scan). Last scan: **Dec 6, 2026**.
+Weekly cryptographic inventory of my own public repositories, produced with [crypto-inventory-demo](https://github.com/raybeecham/crypto-inventory-demo) (CodeQL for Python plus a TLS configuration scan). Last scan: **Dec 13, 2026**.
 
 - Repositories scanned: **9**
-- Findings: **46**
-- PQC status: SAFE 45 · NOT_SAFE 0 · UNKNOWN 1
+- Findings: **47**
+- PQC status: SAFE 46 · NOT_SAFE 0 · UNKNOWN 1
 - Harvest-now-decrypt-later exposure: 0
 
 Coverage limits: Python source and text configuration only. JavaScript, TypeScript, Java builds, dependencies, and runtime traffic are not scanned here, so an empty row means "nothing found in scanned files", not "no cryptography". The scanner's own repository is excluded because it ships intentionally weak fixtures.
@@ -17,7 +17,7 @@ Coverage limits: Python source and text configuration only. JavaScript, TypeScri
 | [modern-practical-pki](https://github.com/raybeecham/modern-practical-pki) | 0 | — |
 | [pqc-readiness-war-room](https://github.com/raybeecham/pqc-readiness-war-room) | 0 | — |
 | [quantum-oncology-benchmark](https://github.com/raybeecham/quantum-oncology-benchmark) | 3 | SHA-256 ×3 |
-| [quantum-research-scout](https://github.com/raybeecham/quantum-research-scout) | 43 | SHA-256 ×42 · SHA-1 ×1 |
+| [quantum-research-scout](https://github.com/raybeecham/quantum-research-scout) | 44 | SHA-256 ×43 · SHA-1 ×1 |
 | [raybeecham](https://github.com/raybeecham/raybeecham) | 0 | — |
 | [Test_2](https://github.com/raybeecham/Test_2) | 0 | — |
 
@@ -43,21 +43,21 @@ Coverage limits: Python source and text configuration only. JavaScript, TypeScri
 | quantum-research-scout | [pqc_quantum_research_agent/claim_ledger.py:1039](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/claim_ledger.py#L1039) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/claim_ledger.py:1129](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/claim_ledger.py#L1129) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/claim_ledger.py:1153](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/claim_ledger.py#L1153) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:143](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L143) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:194](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L194) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:208](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L208) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:335](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L335) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:345](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L345) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:237](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L237) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:299](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L299) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:313](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L313) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:440](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L440) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/conferences.py:450](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/conferences.py#L450) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/decision_center.py:544](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/decision_center.py#L544) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/evidence_review.py:180](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/evidence_review.py#L180) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/news_intelligence.py:1053](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/news_intelligence.py#L1053) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/news_intelligence.py:1102](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/news_intelligence.py#L1102) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/news_intelligence.py:1486](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/news_intelligence.py#L1486) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/news_intelligence.py:1533](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/news_intelligence.py#L1533) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/procurement_intelligence.py:295](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/procurement_intelligence.py#L295) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/procurement_intelligence.py:788](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/procurement_intelligence.py#L788) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/procurement_intelligence.py:1211](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/procurement_intelligence.py#L1211) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/publication.py:26](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/publication.py#L26) | SHA-256 | LOW | SAFE | Modern hash |
-| quantum-research-scout | [pqc_quantum_research_agent/publication.py:47](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/publication.py#L47) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/publication.py:73](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/publication.py#L73) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [pqc_quantum_research_agent/publication.py:101](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/publication.py#L101) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/scoring_calibration.py:653](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/scoring_calibration.py#L653) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/scoring_calibration.py:1034](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/scoring_calibration.py#L1034) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/story_archive.py:105](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/story_archive.py#L105) | SHA-256 | LOW | SAFE | Modern hash |
@@ -67,7 +67,8 @@ Coverage limits: Python source and text configuration only. JavaScript, TypeScri
 | quantum-research-scout | [pqc_quantum_research_agent/story_follow.py:159](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/story_follow.py#L159) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/strategic_forecasts.py:825](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/strategic_forecasts.py#L825) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [pqc_quantum_research_agent/text.py:41](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/pqc_quantum_research_agent/text.py#L41) | SHA-1 | HIGH | UNKNOWN | Broken hash |
-| quantum-research-scout | [scripts/build_dashboard.py:358](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/scripts/build_dashboard.py#L358) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [scripts/build_dashboard.py:396](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/scripts/build_dashboard.py#L396) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [scripts/report_schedule.py:75](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/scripts/report_schedule.py#L75) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [scripts/report_schedule.py:131](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/scripts/report_schedule.py#L131) | SHA-256 | LOW | SAFE | Modern hash |
 | quantum-research-scout | [scripts/sync_feed_issues.py:20](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/scripts/sync_feed_issues.py#L20) | SHA-256 | LOW | SAFE | Modern hash |
+| quantum-research-scout | [tests/test_publication.py:95](https://github.com/raybeecham/quantum-research-scout/blob/HEAD/tests/test_publication.py#L95) | SHA-256 | LOW | SAFE | Modern hash |

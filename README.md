@@ -22,13 +22,13 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 ## <img src="assets/signal-mark.svg" width="28" height="28" alt=""> Live from the research desk
 
 <!-- FRONTIER-SIGNAL:START -->
-**Rising this week:** ↗ Quantum Hardware · ↗ Patent Intelligence · ↗ Standards / Government · ↗ Quantum Sensing
+**Rising this week:** ↗ Quantum Hardware · ↗ Standards / Government · ↗ AI Security · ↗ Vendor / Industry
 
 - ↘ **PQC / Crypto Agility** · [AI attacks hint at quantum risk for lattice cryptography migration](https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice) <sub>Quantum Zeitgeist, Dec 11</sub>
-- → **QEC / Fault Tolerance** · [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) <sub>The Quantum Insider, Dec 11</sub>
-- ↘ **Quantum Software / Tooling** · [RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware) <sub>Quantum Computing Report, Dec 12</sub>
+- ↘ **QEC / Fault Tolerance** · [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) <sub>The Quantum Insider, Dec 11</sub>
+- ↘ **Patent Intelligence** · [FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION](https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data) <sub>Quantum Computing Patents, Dec 9</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-13 17:39 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-14 12:08 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

@@ -26,9 +26,9 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 
 - → **PQC / Crypto Agility** · [FinHarbor adopts NSA’s post-quantum cryptography for core platform](https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core) <sub>Quantum Zeitgeist, Dec 15</sub>
 - → **QEC / Fault Tolerance** · [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) <sub>The Quantum Insider, Dec 11</sub>
-- ↘ **Patent Intelligence** · [FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION](https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data) <sub>Quantum Computing Patents, Dec 9</sub>
+- ↗ **Quantum Software / Tooling** · [RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware) <sub>Quantum Computing Report, Dec 12</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-16 00:14 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-17 00:12 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

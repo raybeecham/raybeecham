@@ -25,10 +25,10 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 **Rising this week:** ↗ Quantum Software / Tooling · ↗ AI Security · ↗ Quantum Sensing · ↗ Vendor / Industry
 
 - → **PQC / Crypto Agility** · [FinHarbor adopts NSA’s post-quantum cryptography for core platform](https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core) <sub>Quantum Zeitgeist, Dec 15</sub>
-- → **QEC / Fault Tolerance** · [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) <sub>The Quantum Insider, Dec 11</sub>
-- ↗ **Quantum Software / Tooling** · [RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware) <sub>Quantum Computing Report, Dec 12</sub>
+- → **QEC / Fault Tolerance** · [Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout](https://arxiv.org/abs/2612.17839) <sub>arXiv RSS quant-ph, Dec 13</sub>
+- → **Quantum Networking** · [Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering) <sub>Quantum Computing Report, Dec 18</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-18 00:16 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-19 00:10 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

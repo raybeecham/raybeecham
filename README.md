@@ -28,7 +28,7 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 - → **QEC / Fault Tolerance** · [Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout](https://arxiv.org/abs/2612.17839) <sub>arXiv RSS quant-ph, Dec 13</sub>
 - → **Quantum Networking** · [Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering) <sub>Quantum Computing Report, Dec 18</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-19 00:10 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-20 00:11 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

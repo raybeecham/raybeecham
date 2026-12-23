@@ -22,13 +22,13 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 ## <img src="assets/signal-mark.svg" width="28" height="28" alt=""> Live from the research desk
 
 <!-- FRONTIER-SIGNAL:START -->
-**Rising this week:** ↗ PQC / Crypto Agility · ↗ Quantum Networking · ↗ AI Security · ↗ Quantum Sensing · ↗ Vendor / Industry
+**Rising this week:** ↗ Quantum Networking · ↗ AI Security · ↗ Quantum Sensing · ↗ Vendor / Industry
 
-- ↗ **PQC / Crypto Agility** · [FinHarbor adopts NSA’s post-quantum cryptography for core platform](https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core) <sub>Quantum Zeitgeist, Dec 15</sub>
+- → **PQC / Crypto Agility** · [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) <sub>IACR ePrint, Dec 22</sub>
+- → **Quantum Hardware** · [Google ships Pixel 11 with post-quantum security built into chip](https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel) <sub>Quantum Zeitgeist, Dec 18</sub>
 - ↗ **Quantum Networking** · [Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering) <sub>Quantum Computing Report, Dec 18</sub>
-- → **Quantum Software / Tooling** · [Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme](https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership) <sub>The Quantum Insider, Dec 18</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-22 00:17 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-23 00:16 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>

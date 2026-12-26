@@ -24,11 +24,11 @@ I build security tools, research systems, and hands-on quantum experiments. My w
 <!-- FRONTIER-SIGNAL:START -->
 **Rising this week:** ↗ Quantum Networking · ↗ Standards / Government · ↗ Quantum Sensing · ↗ Vendor / Industry
 
-- → **PQC / Crypto Agility** · [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) <sub>IACR ePrint, Dec 22</sub>
-- → **Quantum Hardware** · [Google ships Pixel 11 with post-quantum security built into chip](https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel) <sub>Quantum Zeitgeist, Dec 18</sub>
-- ↗ **Quantum Networking** · [Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering) <sub>Quantum Computing Report, Dec 18</sub>
+- ↘ **PQC / Crypto Agility** · [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) <sub>IACR ePrint, Dec 22</sub>
+- ↘ **QEC / Fault Tolerance** · [Google backs early fault-tolerant quantum algorithms with awards up to $100k](https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges) <sub>Quantum Zeitgeist, Dec 21</sub>
+- ↗ **Quantum Networking** · [Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer](https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer) <sub>Quantum Computing Report, Dec 19</sub>
 
-<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-25 00:13 UTC · headlines are not reviewed or endorsed.</sub>
+<sub>Machine-selected from the [Frontier Signal](https://raybeecham.github.io/quantum-research-scout/) evidence ledger · updated 2026-12-26 00:09 UTC · headlines are not reviewed or endorsed.</sub>
 <!-- FRONTIER-SIGNAL:END -->
 
 <a id="public-projects"></a>
